@@ -30,12 +30,6 @@ interface ShuffleResult {
   rarity: 'SSR' | 'SR' | 'R' | 'N';
 }
 
-interface RarityColor {
-  bg: string;
-  text: string;
-  glow: string;
-}
-
 // Mock data
 const mockShuffleData: ShuffleData = {
   title: "Summer Collection 2025",
@@ -62,14 +56,6 @@ const mockResult: ShuffleResult = {
   name: "Golden Phoenix",
   image: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=400&auto=format&fit=crop&q=60",
   rarity: "SR",
-};
-
-// Rarity color mapping
-const rarityColors: Record<string, RarityColor> = {
-  SSR: { bg: 'linear-gradient(135deg, #FFD700 0%, #FFA500 100%)', text: '#000', glow: 'rgba(255, 215, 0, 0.5)' },
-  SR: { bg: 'linear-gradient(135deg, #C084FC 0%, #8B5CF6 100%)', text: '#fff', glow: 'rgba(139, 92, 246, 0.5)' },
-  R: { bg: 'linear-gradient(135deg, #60A5FA 0%, #3B82F6 100%)', text: '#fff', glow: 'rgba(59, 130, 246, 0.5)' },
-  N: { bg: 'linear-gradient(135deg, #9CA3AF 0%, #6B7280 100%)', text: '#fff', glow: 'rgba(107, 114, 128, 0.5)' },
 };
 
 // Components
